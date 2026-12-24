@@ -41,6 +41,7 @@
 ### 2.1 실시간 추론 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260}}}%%
 flowchart TD
     CAM["시험 영상<br/>RTSP 실시간 송출<br/>1280 x 720"]
     RX["수신<br/>별도 스레드<br/>끊김 재접속<br/>영상 경계 판정"]
@@ -55,6 +56,7 @@ flowchart TD
 ### 2.2 분야별 판정 구조
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260}}}%%
 flowchart TD
     subgraph PERSON["침입 · 배회"]
         direction LR
@@ -83,6 +85,7 @@ flowchart TD
 ### 2.3 실험과 평가 체계
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260}}}%%
 flowchart TD
     DATA["데이터 구축<br/>손라벨 · SAM2 전파<br/>공개 데이터<br/>합성 데이터"]
     LEAK["누수 검사<br/>채점 영상 차단"]
